@@ -41,7 +41,7 @@ Python 3.11+, Streamlit, Groq/Gemini SDK, pypdf (optional), python-dotenv.
 pytest -q
 ```
 
-## Demo (suggested 90s recording)
+## Demo (https://explainitback-hhjeao9lowhsze495exdqq.streamlit.app/)
 1. Enter topic "photosynthesis"; paste a flawed explanation ("plants eat sunlight").
 2. Watch the AI ask a probing question; revise.
 3. Finish -> gap report + 3 practice questions.
